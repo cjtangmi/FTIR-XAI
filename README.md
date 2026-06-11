@@ -1,4 +1,4 @@
-# MCTS Methods Codebase
+# FTIR-MCTS Methods Codebase
 
 Research code shared for publication: Towards transparent and interpretable screening: multi-biofluid FTIR spectroscopy with LLM-Augmented explainability for pancreatic cancer detection.
 
